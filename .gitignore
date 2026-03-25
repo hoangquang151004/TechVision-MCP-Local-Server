@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.venv/
+tasks/
+connect_postgress.py
+fix_bug/
+docs/
+tests/

@@ -1,0 +1,7 @@
+mcp
+starlette
+uvicorn
+pymysql
+psycopg2
+python-dotenv
+pytest
